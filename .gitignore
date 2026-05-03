@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Pipeline outputs
+outputs/
+**/outputs/
+
+# Caches (should live in /work/$USER/cache anyway, but just in case)
+.cache/
+huggingface/
+torch_extensions/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Virtualenvs (we use conda env at /work)
+.venv/
+venv/
+
+# Big intermediate files we don't want committed
+*.npz
+*.pth
+*.pt
+*.safetensors
+*.glb
+*.ply
+*.obj
+*.mtl
+*.fbx
+
+# But DO commit everything in data/ — shipped examples + GT meshes.
+!data/
+!data/**
+
+# Logs
+*.log
+*.out
+slurm-*.out
